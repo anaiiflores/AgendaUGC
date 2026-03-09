@@ -1,0 +1,9 @@
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/txtDay"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:gravity="center"
+    android:background="@drawable/bg_card"
+    android:textColor="@color/text_title"
+    android:textStyle="bold"
+    android:layout_margin="4dp"/>

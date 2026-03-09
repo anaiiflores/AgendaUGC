@@ -1,0 +1,54 @@
+<resources>
+    <!-- Fondo rosita -->
+    <color name="bg_pink">#FCEAF2</color>
+    <color name="bg_pink_soft">#FFF4F8</color>
+
+    <!-- Primario fucsia (botones, iconos, acentos) -->
+    <color name="pink_primary">#FF1E8A</color>
+    <color name="pink_primary_dark">#B0004F</color>
+
+    <!-- Bordes y líneas suaves -->
+    <color name="pink_stroke">#FFC1DC</color>
+    <color name="divider_pink">#FFD6E8</color>
+
+    <!-- Texto -->
+    <color name="text_title">#7A0037</color>
+    <color name="text_body">#8A2D55</color>
+    <color name="text_muted">#B36A8B</color>
+
+    <!-- Blancos -->
+    <color name="white">#FFFFFF</color>
+
+    <!-- Chips / estados -->
+    <color name="chip_low">#DDEBFF</color>
+    <color name="chip_medium">#FFE3C7</color>
+    <color name="chip_high">#FFD1E4</color>
+
+    <!-- Puntitos de color (event dots) -->
+    <color name="dot_blue">#3D7CFF</color>
+    <color name="dot_orange">#FF9B2F</color>
+    <color name="dot_green">#2ECC71</color>
+    <color name="dot_purple">#8A5CFF</color>
+
+
+    <color name="black">#FF000000</color>
+    <color name="rosaa">#F2A1A1</color>
+    <color name="rosaorcuro">#EF6D6D</color>
+    <color name="blanco">#ffefdb</color>
+    <color name="tile_2">#EFADDB</color>
+    <color name="tile_4">#F2A1A1</color>
+    <color name="tile_8">#F05757</color>
+    <color name="tile_16">#8E0E88</color>
+    <color name="tile_32">#D85BD7</color>
+    <color name="tile_64">#B64CFF</color>
+    <color name="tile_128">#8F5BFF</color>
+    <color name="tile_256">#6A57FF</color>
+    <color name="tile_512">#5A3BFF</color>
+    <color name="tile_1024">#4321B3</color>
+    <color name="tile_2048">#2D0A6B</color>
+
+    <color name="tile_text_dark">#6B2B4A</color>
+    <color name="tile_text_light">#FFFFFFFF</color>
+
+
+</resources>
